@@ -4528,8 +4528,8 @@ ${bondNote}
       try {
         lastApiError = '';
         const preferredModels = workingModelName
-          ? [workingModelName, 'gemini-2.5-flash', 'gemini-2.0-flash']
-          : ['gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-1.5-flash'];
+          ? [workingModelName, 'gemini-4-hydrogen', 'gemini-3.8-flash', 'gemini-3.1-flash-lite']
+          : ['gemini-4-hydrogen', 'gemini-3.8-flash', 'gemini-3.1-flash-lite', 'gemini-2.5-flash'];
         let availableModels = [];
         try {
           availableModels = await getCachedAvailableModels(preferredModels);
@@ -14993,7 +14993,7 @@ body.v97-season-on.v75-ambiance-on .v75-ambiance-layer { opacity:1 !important; }
     }).join('\n');
     const prompt = '다음 블루 아카이브 롤플레이 대화를 5~8문장으로 요약하세요. 인물 관계, 약속, 감정, 진행 중인 사건을 남기세요. 불필요한 대사는 생략.\n\n' + recent;
     try {
-      const models = ['gemini-2.0-flash', 'gemini-1.5-flash', 'gemini-1.5-flash-latest'];
+      const models = ['gemini-3.1-flash-lite', 'gemini-4-hydrogen', 'gemini-3.8-flash'];
       for (let i = 0; i < models.length; i++) {
         try {
           const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + models[i] + ':generateContent?key=' + apiKey, {
@@ -15111,7 +15111,7 @@ body.v97-season-on.v75-ambiance-on .v75-ambiance-layer { opacity:1 !important; }
     }).join('\n');
     const prompt = '당신은 블루 아카이브 캐릭터 「' + persona.name + '」입니다. 인연 랭크 ' + rank + ' 기준으로, 선생님과의 최근 대화를 떠올리며 짧은 일기 또는 편지(120~220자)를 1편 쓰세요. 1인칭. 캐릭터 말투 유지. 메타 발언 금지.\n최근 대화:\n' + recent;
     try {
-      const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=' + apiKey, {
+      const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-4-hydrogen:generateContent?key=' + apiKey, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -19151,7 +19151,7 @@ body.v97-season-on.v75-ambiance-on .v75-ambiance-layer { opacity:1 !important; }
 
     var prompt = personaHint + '\n\n[단톡 로그]\n' + transcript.slice(0, 12000) + '\n\n위 대화를 스포일러·메타 설명 없이 핵심만 요약하세요.';
 
-    var models = ['gemini-2.0-flash', 'gemini-1.5-flash', 'gemini-2.0-flash-lite'];
+    var models = ['gemini-3.1-flash-lite', 'gemini-4-hydrogen', 'gemini-3.8-flash'];
     for (var i = 0; i < models.length; i++) {
       try {
         var url = 'https://generativelanguage.googleapis.com/v1beta/models/' + models[i] + ':generateContent?key=' + encodeURIComponent(key);
@@ -22925,7 +22925,7 @@ body.v112-hide-avatar .avatar-wrap{display:none!important}
         }
       } catch (e) {}
 
-      var models = ['gemini-2.0-flash', 'gemini-2.5-flash', 'gemini-1.5-flash'];
+      var models = ['gemini-4-hydrogen', 'gemini-3.8-flash', 'gemini-3.1-flash-lite'];
       var responseText = null;
       var lastErr = '';
 
