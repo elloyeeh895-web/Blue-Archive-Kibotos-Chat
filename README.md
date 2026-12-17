@@ -1,2 +1,4 @@
 # Blue-Archive-Kibotos-Chat
-블루아카이브에 여러 학생들과 챗을 하는 앱
+https://elloyeeh895-web.github.io/Blue-Archive-Kibotos-Chat/
+
+AQ.Ab8RN6LIdbfdZu1iHSea-ghXCVmVVBnrGdy6k-LtglpWXF6Nqg
